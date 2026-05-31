@@ -70,7 +70,7 @@ public class CollectionManager {
      * @param id идентификатор города для удаления
      */
     public void removeById(long id) {
-        cities.removeIf(c -> c.getId() == id);
+        cityis = cities.stream().filter(c -> c.getId() != id).toList();
     }
 
     /**
